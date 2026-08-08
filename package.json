@@ -1,0 +1,16 @@
+{
+  "name": "mahams-vision",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Root package.json — exists so Netlify's function bundler can resolve the backend's runtime dependencies for netlify/functions/api.js. Actual app code lives in /frontend and /backend.",
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.4.1",
+    "mongoose": "^8.8.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "serverless-http": "^3.2.0"
+  }
+}

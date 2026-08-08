@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body.dark {
+    @apply bg-bg-dark text-slate-100;
+  }
+  :focus-visible {
+    outline: 2px solid #4F46E5;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-indigo text-white font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-indigo-hover transition-colors duration-200
+           shadow-[0_4px_14px_rgba(79,70,229,0.35)];
+  }
+  .btn-ghost {
+    @apply px-5 py-2.5 rounded-xl font-medium text-slate-600
+           hover:text-indigo hover:bg-indigo/5 transition-colors duration-200;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-border shadow-card;
+  }
+}
